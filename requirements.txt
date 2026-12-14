@@ -1,0 +1,5 @@
+PyMuPDF>=1.24.0
+numpy>=1.26.0
+streamlit>=1.36.0
+sentence-transformers>=3.0.0
+openai>=1.0.0
