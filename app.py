@@ -17,7 +17,7 @@ _REQUIRED_PACKAGES = {
 _missing = [package for module, package in _REQUIRED_PACKAGES.items()
             if importlib.util.find_spec(module) is None]
 if _missing:
-    print("Installing missing PharmaResearch AI dependencies:", ", ".join(_missing))
+    print("Installing missing Cite and Seek dependencies:", ", ".join(_missing))
     subprocess.check_call([sys.executable, "-m", "pip", "install", *_missing])
 
 import os
@@ -28,7 +28,7 @@ import numpy as np
 import streamlit as st
 from sentence_transformers import SentenceTransformer
 
-st.set_page_config(page_title="PharmaResearch AI", page_icon="🧬", layout="wide")
+st.set_page_config(page_title="Cite and Seek", page_icon="🧬", layout="wide")
 
 st.markdown("""
 <style>
@@ -140,7 +140,7 @@ st.markdown("""
     hr { border-color: #b8dce2; }
 </style>
 <div class="hero">
-  <h1>🧬 PharmaResearch AI</h1>
+  <h1>🧬 Cite and Seek</h1>
   <p>Enterprise RAG research assistant · Search scientific documents and trace every answer to its source.</p>
 </div>
 """, unsafe_allow_html=True)
@@ -214,7 +214,7 @@ def generate_answer(question: str, hits: List[Dict[str, Any]]):
                 temperature=0.1,
                 messages=[
                     {"role": "system", "content": (
-                        "You are PharmaResearch AI, a research-document assistant. Answer only using the supplied context. "
+                        "You are Cite and Seek, a research-document assistant. Answer only using the supplied context. "
                         "Do not add outside facts or invent findings. If evidence is insufficient, say so. "
                         "Distinguish reported study findings from interpretation. Include inline source references using [Source: filename, page N]. "
                         "Do not provide medical advice or make clinical decisions."

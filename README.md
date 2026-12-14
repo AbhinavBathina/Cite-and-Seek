@@ -1,6 +1,6 @@
 # Cite-and-Seek
 
-PharmaResearch AI is a Streamlit RAG prototype for searching text-based PDF research documents.
+Cite and Seek is a Streamlit RAG prototype for searching text-based PDF research documents.
 
 ## Run locally
 
