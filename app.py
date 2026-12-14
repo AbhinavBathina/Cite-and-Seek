@@ -96,6 +96,32 @@ st.markdown("""
         border: 1px solid #add7df;
         border-radius: 10px;
     }
+    [data-testid="stFileUploader"] {
+        background: #fff4df;
+        border: 2px dashed #e09a46;
+        border-radius: 12px;
+        padding: 0.55rem;
+    }
+    [data-testid="stFileUploaderDropzone"] {
+        background: #fffaf2;
+        border: 1px solid #f0c27c;
+        border-radius: 8px;
+    }
+    [data-testid="stFileUploaderDropzone"] * {
+        color: #7a5024 !important;
+    }
+    [data-testid="stTextArea"] textarea {
+        background: #f7fcfd;
+        border: 2px solid #b9dde5;
+        border-radius: 12px;
+        color: #000000;
+    }
+    [data-testid="stTextArea"] textarea::placeholder {
+        color: #000000;
+    }
+    [data-testid="stTextArea"] label p {
+        color: #000000 !important;
+    }
     .stButton > button {
         background: #48aeb8;
         color: white;
