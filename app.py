@@ -47,6 +47,10 @@ st.markdown("""
     [data-testid="stSidebar"] * {
         color: #17384a;
     }
+    [data-testid="stSidebar"] [data-testid="stAlert"] [data-testid="stMarkdownContainer"],
+    [data-testid="stSidebar"] [data-testid="stAlert"] [data-testid="stMarkdownContainer"] p {
+        color: #000000 !important;
+    }
     .hero {
         padding: 1.4rem 1.6rem;
         border-radius: 16px;
