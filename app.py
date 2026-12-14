@@ -123,15 +123,15 @@ st.markdown("""
         color: #000000 !important;
     }
     .stButton > button {
-        background: #48aeb8;
+        background: #287f89;
         color: white;
-        border: 1px solid #369aa5;
+        border: 1px solid #1f6972;
         border-radius: 8px;
     }
     .stButton > button:hover {
-        background: #369aa5;
+        background: #1f6972;
         color: white;
-        border-color: #287f89;
+        border-color: #17545c;
     }
     hr { border-color: #b8dce2; }
 </style>
